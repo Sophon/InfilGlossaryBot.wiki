@@ -48,13 +48,13 @@ Just like us, the bot has to live somewhere and in the hearts is not a viable an
 
 2. https://cloud.google.com/ - the trial is free. At the moment of this writing, I haven't finished the trial yet, so the rest is uncharted territory. If you want to try GCP out, this tutorial is helpful: https://www.youtube.com/watch?v=lEKp2O7MTfY
 
-3. self-host - you can use a Raspberry Pi and then keep running it 24/7. Since you don't need a website or anything like that, you don't need to dabble in web routing, which is a goddamn sh!tshow.
+3. self-host - you can use a Raspberry Pi and then keep running it 24/7. Since you don't need a website or anything like that, you don't need to dabble in web routing, which is a goddamn 💩-show.
 
 # 4. (optional) Test the bot
 
-In order to not embarrass ourselves, we always test our sh!t before we ship our sh!t. Thankfully, I've already done that for you. But in case you're paranoid or you mucked up a previous step, it might be a good idea to invite the bot somewhere discretely and testing it out. As Leonardo DiCaprio said to Jennifer Connelly in Blood Diamond: 
+In order to not embarrass ourselves, we always test our 💩 before we ship our 💩. Thankfully, I've already done that for you. But in case you're paranoid or you mucked up a previous step, it might be a good idea to invite the bot somewhere discretely and test it out. As Leonardo DiCaprio said to Jennifer Connelly in Blood Diamond: 
 
-`Well, off the record, I like to get kissed before I get fcked...`
+`Well, off the record, I like to get kissed before I get focked...`
 
 ____
 

@@ -1,3 +1,5 @@
 Welcome to the InfilGlossaryBot wiki!
 
-TODO: How to host your InfilGlossary bot.
+Some useful things:
+
+- [how to host your own instance of the InfilGlossary bot](https://github.com/Sophon/InfilGlossaryBot/wiki/Hosting-your-own-Glossary-bot)
